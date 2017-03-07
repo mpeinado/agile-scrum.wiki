@@ -3,7 +3,7 @@ There is an unlimited number of ways to implement scrum. An organization that wa
 It is important to have an share a common language when talking about agile Scrum. 
 
 Agile 
-Scrum can be used for new-product development and Kanban fir interrupting-driven support. 
+Scrum can be used for new-product development and Kanban for interrupting-driven support. 
 
 Scrum Framework 
 Scrum is a framework for organizing and managing work. 
@@ -16,16 +16,16 @@ Scrum Benefits
 * Confidence to succeed in a complex world
 * More joy 
 
-Scrum Practices 
+## Scrum Practices 
 
 
-Roles
+### Roles
 * Product Owner
 * Scrum Master
 * Development Team
 
 
-Activities 
+### Activities 
 * Sprint
 * Sprint Planning
 * Daily Scrum
@@ -35,14 +35,10 @@ Activities
 * Product Backlog Grooming 
 
 
-Artifacts
+### Artifacts
 * Product backlog
 * Sprint backlog
 * Potentially shippable product increment
-
-
-
-
 
 
 Product Backlog 
@@ -51,3 +47,12 @@ Iterations
 
 Cross-functional Teams 
 
+**Product Owner**
+The product owner is the empowered central point of product leadership. He/she is responsible for deciding which features and functionality to build and in what order to build them. The product owner maintains and communicates a clear vision of what the Scrum team is trying to achieve. The product owner has the obligation to make sure that the most valuable work possible is always performed. The product owner actively collaborates with the ScrumMaster and development team and must available to answer questions soon after they are posted.  
+
+**ScrumMaster**
+The ScrumMaster helps everyone involved understand and embrace the Scrum values, principals, and practices. He/She acts as a coach. Providing process leadership and helping the Scrum team and the rest of the organization develop their own high performance, organization-specific Scrum approach. 
+
+**Product Backlog**
+We always do them most valuable work first. The product owner, with the input from the rest of the Scrum team, is responsible for determining and managing the sequence of this work and communicating it in the for of a prioritised list knows as the product backlog. 
+The product owner collaborates with internal and external stakeholders to gather and define the product backlog items. 
