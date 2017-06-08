@@ -47,12 +47,43 @@ Iterations
 
 Cross-functional Teams 
 
-**Product Owner**
+## Scrum Framework
+
+### Scrum Roles
+#### Product Owner (PO)
 The product owner is the empowered central point of product leadership. He/she is responsible for deciding which features and functionality to build and in what order to build them. The product owner maintains and communicates a clear vision of what the Scrum team is trying to achieve. The product owner has the obligation to make sure that the most valuable work possible is always performed. The product owner actively collaborates with the ScrumMaster and development team and must available to answer questions soon after they are posted.  
 
-**ScrumMaster**
+#### ScrumMaster
 The ScrumMaster helps everyone involved understand and embrace the Scrum values, principals, and practices. He/She acts as a coach. Providing process leadership and helping the Scrum team and the rest of the organization develop their own high performance, organization-specific Scrum approach. 
 
-**Product Backlog**
-We always do them most valuable work first. The product owner, with the input from the rest of the Scrum team, is responsible for determining and managing the sequence of this work and communicating it in the for of a prioritised list knows as the product backlog. 
+#### Development Team
+@TODO
+
+
+### Product Backlog
+We always do them most valuable work first. The product owner, with the input from the rest of the Scrum team, is responsible for determining and managing the sequence of this work and communicating it in the for of a prioritized list knows as the product backlog. 
 The product owner collaborates with internal and external stakeholders to gather and define the product backlog items. 
+
+### Sprint Planning
+@TODO
+
+### 2 Week Sprint 
+@TODO
+
+
+#### Daily Stand-up
+@TODO
+
+
+### Sprint Demo
+@TODO
+
+
+### Sprint Retrospective
+@TODO
+
+### Ongoing Backlog Refinement & Story Grooming
+@TODO
+
+
+
