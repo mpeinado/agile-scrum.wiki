@@ -2,8 +2,6 @@ There is an unlimited number of ways to implement scrum. An organization that wa
 
 It is important to have an share a common language when talking about agile Scrum. 
 
-Agile 
-Scrum can be used for new-product development and Kanban for interrupting-driven support. 
 
 Scrum Framework 
 Scrum is a framework for organizing and managing work. 
@@ -18,34 +16,19 @@ Scrum Benefits
 
 ## Scrum Practices 
 
-
-### Roles
-* Product Owner
-* Scrum Master
-* Development Team
-
-
-### Activities 
-* Sprint
-* Sprint Planning
-* Daily Scrum
-* Sprint Execution
-* Sprint Review
-* Sprint Retrospective 
-* Product Backlog Grooming 
-
-
 ### Artifacts
+* User Stories 
+** How to create User Stories
+** User Stories Examples
+*** User stories by users
+*** user stories by development team 
+** Users for User Stories 
+*** @TODO - Create user that play a certain role(e.g. Bob is a sell side user.)
+
+
 * Product backlog
 * Sprint backlog
 * Potentially shippable product increment
-
-
-Product Backlog 
-
-Iterations
-
-Cross-functional Teams 
 
 ## Scrum Framework
 
@@ -57,32 +40,65 @@ The product owner is the empowered central point of product leadership. He/she i
 The ScrumMaster helps everyone involved understand and embrace the Scrum values, principals, and practices. He/She acts as a coach. Providing process leadership and helping the Scrum team and the rest of the organization develop their own high performance, organization-specific Scrum approach. 
 
 #### Development Team
-@TODO
+Typically 5-9 people
+Cross-functional 
+* Support customer 
+* Support each other  
 
+
+#### Stakeholders & Leaders
+@TODO
 
 ### Product Backlog
 We always do them most valuable work first. The product owner, with the input from the rest of the Scrum team, is responsible for determining and managing the sequence of this work and communicating it in the for of a prioritized list knows as the product backlog. 
 The product owner collaborates with internal and external stakeholders to gather and define the product backlog items. 
+@TODO - who does it? 
+@TODO - how to do it? 
 
-### Sprint Planning
+### Scrum Activities
+
+#### Sprint Planning
+Build minimum viable product. 
+* Small deliveries that add value 
+
+Production Support
+
+Velocity 
+@QUESTION - Handel sprint that are web, sql, or MT heavy. What do developers with "light" workload do? 
+
+Look at velocity over 3 month period. 
+
+Number of hours team is available 
+@TODO 
+
+Definition of Done
+@TODO - do it as a team
+
+#### Sprint Execution - Two weeks
 @TODO
 
-### 2 Week Sprint 
+
+#### Daily Stand-up/Scrum
 @TODO
 
 
-#### Daily Stand-up
+#### Sprint Demo
 @TODO
 
 
-### Sprint Demo
-@TODO
+#### Sprint Retrospective
+
+How to grow as a team.
+* Efficiency/Performance 
+* What can we improve as a team. 
+* Taking in new changes/change of requirements 
+* Unit Test
+* Technical debt  
+* Upgrading our technologies
+* Automated Testing 
 
 
-### Sprint Retrospective
-@TODO
-
-### Ongoing Backlog Refinement & Story Grooming
+#### Ongoing Product Backlog Grooming
 @TODO
 
 
