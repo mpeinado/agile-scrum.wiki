@@ -24,7 +24,9 @@ Scrum Benefits
 *** user stories by development team 
 ** Users for User Stories 
 *** @TODO - Create user that play a certain role(e.g. Bob is a sell side user.)
-
+** Great user stories -> Great Teams
+** PO Creates user stories 
+** Sometimes dev team creates user stories 
 
 * Product backlog
 * Sprint backlog
@@ -75,6 +77,8 @@ Definition of Done
 @TODO - do it as a team
 
 #### Sprint Execution - Two weeks
+Start on Wednesday 
+
 @TODO
 
 
@@ -101,5 +105,7 @@ How to grow as a team.
 #### Ongoing Product Backlog Grooming
 @TODO
 
+
+## Team Agreements 
 
 
