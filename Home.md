@@ -107,5 +107,7 @@ How to grow as a team.
 
 
 ## Team Agreements 
-
+decentralize negative behavior
+We all agree to be to meetings on time. 
+We all agree to stay on topic at daily stand ups. 
 
