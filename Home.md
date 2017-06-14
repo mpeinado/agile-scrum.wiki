@@ -110,6 +110,8 @@ https://www.agilealliance.org/glossary/backlog-grooming/#q=~(filters~(postType~(
 
 https://www.scrumalliance.org/community/articles/2011/march/how-to-hold-an-effective-backlog-grooming-session
 
+http://www.scrumcrazy.com/Tips+for+Effective+Backlog+Grooming
+
 ## Team Agreements 
 decentralize negative behavior
 We all agree to be to meetings on time. 
