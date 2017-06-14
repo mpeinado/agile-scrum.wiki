@@ -104,7 +104,11 @@ How to grow as a team.
 
 #### Ongoing Product Backlog Grooming
 @TODO
+https://www.mountaingoatsoftware.com/blog/backlog-grooming-who-should-attend-and-how-to-maximize-value
 
+https://www.agilealliance.org/glossary/backlog-grooming/#q=~(filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_glossary~'aa_organizations~'aa_research_paper~'aa_video)~tags~(~'backlog*20refinement))~searchTerm~'~sort~false~sortDirection~'asc~page~1)
+
+https://www.scrumalliance.org/community/articles/2011/march/how-to-hold-an-effective-backlog-grooming-session
 
 ## Team Agreements 
 decentralize negative behavior
