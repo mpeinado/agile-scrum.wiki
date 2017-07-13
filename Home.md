@@ -83,8 +83,19 @@ Start on Wednesday
 
 
 #### Daily Stand-up/Scrum
-@TODO
+Daily scrum meetings 
+Help set the context for the coming day's work.
 
+Scrum meeting is not a problem-solving or issue resolution meeting. Issues that are raised are taken offline after the meeting. 
+
+During the daily scrum, each team member answer the following 3 questions:
+* What did you do yesterday? 
+* What will you do today ? 
+* Are there any blocker in your way? 
+
+This is a meeting in which team member make commitments to each other. 
+
+It is the job of the scrum master (most of the time) to remove any blockers. 
 
 #### Sprint Demo
 @TODO
